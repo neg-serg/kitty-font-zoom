@@ -1,0 +1,14 @@
+[package]
+name = "kitty-font-zoom"
+version = "0.1.0"
+edition = "2021"
+description = "Control kitty font zoom in the focused Hyprland window"
+license = "MIT"
+
+[[bin]]
+name = "kitty-font-zoom"
+path = "src/main.rs"
+
+[dependencies]
+
+[workspace]
