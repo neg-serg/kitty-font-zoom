@@ -25,7 +25,7 @@ watcher adds that behaviour:
 * the watcher can be switched off per OS window with the user variable
   ``font_zoom`` (``kitten @ set-user-vars font_zoom=off``, the ``off``/``on``/
   ``toggle`` modes of the ``kitty-font-zoom`` script, or ``OSC 1337;
-  SetUserVar`` from the shell -- see docs/howto/kitty-font-zoom.md). Paused
+  SetUserVar`` from the shell -- see README.md). Paused
   means: font goes back to the plain configured size and stops following the
   window, i.e. exactly the pre-watcher kitty behaviour.
 
